@@ -6,11 +6,11 @@ I will be creating a 2D shooter game. The goal is to create a successful game th
 
 ## Motivations
 
-I have always been a big fan of 2D shooter games. They are my favourite childhood video game. Seeing how one can add various elements to a shooter game, it seems like a good opportunity to explore the full potential of python and pygame.
+I have always been a big fan of 2D shooter games. They are my favourite childhood video game. Seeing how one can add various elements to a shooter game, it seems like a good opportunity to explore the full potential of Python and Pygame.
 
 ## Languages
 
-I will be applying python along with one of its coding packages, pygames. Pygames will give me the tools to let me program all the graphics and movements required for the shooter, the enemies and the obstacles that needs to be dodged.
+I will be applying Python along with one of its coding packages, Pygame. Pygame will give me the tools to let me program all the graphics and movements required for the shooter, the enemies and the obstacles that needs to be dodged.
 
 ## Technology
 
@@ -28,13 +28,12 @@ Another problem will be the debugging. Since the code will be fairly large, I am
 
 ## High-Level Learning & Action Outline
 
- * Brainstorm elements for the shooter game; its concept, gameplay, graphics, etc. - 1 Week
- * Experience with pygame and explore its potential regarding movement from keyboard input, graphics, music, etc. - 3 Weeks
- * Design basic outline for the program - 1 Week
- * Development - 6 Weeks
- * Testing & Debugging, fixing any issues - 1 Week
- * Documentation - 1 Week
-
+ * [3/07/2016 to 3/21/2016] Brainstorm Ideas, Wiki Page - 11 Days
+ * [3/22/2016 to 4/13/2016] Research and Learning - 17 Days
+ * [4/14/2016 to 5/25/2016] Development - 30 Days
+ * [5/26/2016 to 5/31/2016] Testing & Debugging, fixing any issues - 4 Days
+ * [6/01/2016 to 6/03/2016] Documentation - 3 Days
+ * [6/06/2016] Project Close - 1 Day
 
 
 
