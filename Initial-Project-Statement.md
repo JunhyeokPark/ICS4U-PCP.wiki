@@ -1,3 +1,5 @@
+Link to Project Plan - https://drive.google.com/a/ycdsbk12.ca/file/d/0B-e_Kha9QwrLNzh5STdrSFZlNlE/view?usp=sharing
+
 ## Objective
 
 I will be creating a 2D shooter game. The goal is to create a successful game that is both challenging and fun to play.
