@@ -28,6 +28,8 @@ Another problem will be the debugging. Since the code will be fairly large, I am
 
 ## High-Level Learning & Action Outline
 
+[GENERAL OUTLINE; may decide to extend depending on situation]
+
  * [3/07/2016 to 3/21/2016] Brainstorm Ideas, Wiki Page - 11 Days
  * [3/22/2016 to 4/13/2016] Research and Learning - 17 Days
  * [4/14/2016 to 5/25/2016] Development - 30 Days
